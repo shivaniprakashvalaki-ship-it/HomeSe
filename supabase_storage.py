@@ -8,7 +8,7 @@ import uuid
 from django.core.files.base import ContentFile
 from django.core.files.storage import Storage
 from django.utils.deconstruct import deconstructible
-from django.utils.text import get_valid_name
+from django.utils.text import get_valid_filename
 
 from supabase_client import SupabaseClient
 
